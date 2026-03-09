@@ -1,3 +1,4 @@
+import 'tsconfig-paths/register';
 import { join } from 'path';
 import { DataSource } from 'typeorm';
 import dotenv from 'dotenv';
